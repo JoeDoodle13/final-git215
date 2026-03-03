@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cozy Cabin Resort</title>
+    <meta name="author" content="Joe Lerche">
+    <meta name="description" content="A beautiful resort nestled away in the Swiss mountains, perfect for a 
+    get away, any time of the year.">
+
+    <!-- fonts -->
+    <link rel="stylesheet" href="https://use.typekit.net/wga1jpy.css">
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+    <link rel="icon" href="./images/favicon.png" type="image/x-icon">
+    <!-- Image by <a href="https://pixabay.com/users/kreatikar-8562930/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=3419889">kreatikar</a> 
+     from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=3419889">Pixabay</a> -->
+
+    <!-- css -->
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <header>
+        <!-- background image -->
+        <div id="swiss-valley" aria-label="A large, wide open valley with a river running through an evergreen forest on a sunny day.">
+            <h1>Cozy Cabin Resort</h1>
+            <nav>
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="#">Accommodations</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="contact">
+        <section>
+            <h2>Contact Us</h2>
+            <p>Please reach out to us with any questions or concerns. We are happy to help you plan your dream vacation with us!</p>
+            <br>
+            <p>Required fields marked with a <span class="required">*</span></p>
+        </section>
+        <img id="swiss-sunset" src="./images/swiss-sunset.jpg" alt="swiss sunset" width="710px" height="270px">
+        <form action="https://wp.zybooks.com/form-viewer.php" method="POST" target="_blank">
+            <!-- name -->
+             <div class="input">
+                <label for="my-name">Name <span class="required">*</span></label>
+                <input type="text" name="my-name" id="my-name" required>
+            </div>
+            <!-- email -->
+            <div class="input">
+                <label for="my-email">Email <span class="required">*</span></label>
+                <input type="email" name="my-email" id="my-email" required>
+            </div>
+            <!-- phone -->
+            <div class="input">
+                <label for="my-phone">Phone</label>
+                <input type="tel" name="my-phone" id="my-phone">
+			</div>
+            <!-- preferred contact-->
+			<fieldset>
+				<legend>Preferred Method of Contact</legend>
+                    <input type="radio" name="contact-pref" id="pref-email" checked>
+                    <label for="pref-email">Email</label>
+                    <input type="radio" name="contact-pref" id="pref-phone">
+                    <label for="pref-phone">Phone</label>
+			</fieldset>
+            <!-- comments -->
+            <div class="input">
+                <label for="my-comments">Comments</label>
+                <textarea name="my-comments" id="my-comments"></textarea>
+            </div>
+            <!-- submit -->
+			<input type="submit" name="my-submit" id="my-submit" value="Submit Form">
+        </form>
+    </main>
+    <footer>
+        <p>Copyright ©2023 - Cozy Cabin Resort</p>
+        <p>This site is for educational purposes only</p>
+    </footer>
+</body>
+</html>
